@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:14:25+00:00",
+  "updated_at": "2026-12-26T20:46:03+00:00",
   "source": "https://open-meteo.com/",
   "cities": [
     {
@@ -7,104 +7,104 @@
       "name_ja": "ハノイ",
       "lat": 21.0285,
       "lon": 105.8542,
-      "temperature": 11.6,
-      "apparent_temperature": 8.0,
-      "humidity": 49,
-      "wind_speed": 11.3,
+      "temperature": 9.2,
+      "apparent_temperature": 6.2,
+      "humidity": 56,
+      "wind_speed": 7.2,
       "weather_code": 0,
       "is_day": 0,
-      "local_time": "2026-12-26T23:00"
+      "local_time": "2026-12-27T03:45"
     },
     {
       "name": "Ho Chi Minh City",
       "name_ja": "ホーチミン",
       "lat": 10.8231,
       "lon": 106.6297,
-      "temperature": 26.1,
-      "apparent_temperature": 26.3,
-      "humidity": 57,
-      "wind_speed": 15.4,
-      "weather_code": 0,
+      "temperature": 24.0,
+      "apparent_temperature": 24.3,
+      "humidity": 61,
+      "wind_speed": 11.4,
+      "weather_code": 3,
       "is_day": 0,
-      "local_time": "2026-12-26T23:00"
+      "local_time": "2026-12-27T03:45"
     },
     {
       "name": "Da Nang",
       "name_ja": "ダナン",
       "lat": 16.0544,
       "lon": 108.2022,
-      "temperature": 19.6,
-      "apparent_temperature": 18.8,
-      "humidity": 78,
-      "wind_speed": 19.4,
-      "weather_code": 51,
+      "temperature": 19.0,
+      "apparent_temperature": 19.3,
+      "humidity": 93,
+      "wind_speed": 17.5,
+      "weather_code": 81,
       "is_day": 0,
-      "local_time": "2026-12-26T23:00"
+      "local_time": "2026-12-27T03:45"
     },
     {
       "name": "Hue",
       "name_ja": "フエ",
       "lat": 16.4637,
       "lon": 107.5909,
-      "temperature": 19.7,
-      "apparent_temperature": 19.0,
-      "humidity": 72,
-      "wind_speed": 15.1,
-      "weather_code": 2,
+      "temperature": 19.6,
+      "apparent_temperature": 18.3,
+      "humidity": 68,
+      "wind_speed": 17.5,
+      "weather_code": 3,
       "is_day": 0,
-      "local_time": "2026-12-26T23:00"
+      "local_time": "2026-12-27T03:45"
     },
     {
       "name": "Hai Phong",
       "name_ja": "ハイフォン",
       "lat": 20.8449,
       "lon": 106.6881,
-      "temperature": 10.9,
-      "apparent_temperature": 7.7,
-      "humidity": 52,
-      "wind_speed": 8.8,
+      "temperature": 9.4,
+      "apparent_temperature": 6.3,
+      "humidity": 57,
+      "wind_speed": 8.1,
       "weather_code": 0,
       "is_day": 0,
-      "local_time": "2026-12-26T23:00"
+      "local_time": "2026-12-27T03:45"
     },
     {
       "name": "Can Tho",
       "name_ja": "カントー",
       "lat": 10.0452,
       "lon": 105.7469,
-      "temperature": 26.3,
-      "apparent_temperature": 29.4,
-      "humidity": 77,
-      "wind_speed": 12.4,
-      "weather_code": 1,
+      "temperature": 23.8,
+      "apparent_temperature": 24.9,
+      "humidity": 72,
+      "wind_speed": 13.8,
+      "weather_code": 3,
       "is_day": 0,
-      "local_time": "2026-12-26T23:00"
+      "local_time": "2026-12-27T03:45"
     },
     {
       "name": "Nha Trang",
       "name_ja": "ニャチャン",
       "lat": 12.2388,
       "lon": 109.1968,
-      "temperature": 22.8,
-      "apparent_temperature": 24.3,
-      "humidity": 81,
-      "wind_speed": 14.2,
+      "temperature": 22.5,
+      "apparent_temperature": 23.4,
+      "humidity": 75,
+      "wind_speed": 14.3,
       "weather_code": 3,
       "is_day": 0,
-      "local_time": "2026-12-26T23:00"
+      "local_time": "2026-12-27T03:45"
     },
     {
       "name": "Da Lat",
       "name_ja": "ダラット",
       "lat": 11.9404,
       "lon": 108.4583,
-      "temperature": 14.7,
-      "apparent_temperature": 10.6,
-      "humidity": 82,
-      "wind_speed": 31.9,
-      "weather_code": 3,
+      "temperature": 14.1,
+      "apparent_temperature": 10.2,
+      "humidity": 85,
+      "wind_speed": 30.1,
+      "weather_code": 2,
       "is_day": 0,
-      "local_time": "2026-12-26T23:00"
+      "local_time": "2026-12-27T03:45"
     }
   ]
 }
